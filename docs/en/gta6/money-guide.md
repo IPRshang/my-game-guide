@@ -13,9 +13,9 @@ Most "get rich" GTA write-ups are just numbered lists of activities. That framin
 
 If you want the campaign context for why Vice City's economy works this way, our [GTA 6 story walkthrough](/en/gta6/story-guide/) covers the Lucia & Jason setup, and the right rides for cargo runs are in our [best vehicles tier list](/en/gta6/best-vehicles/). Chasing the Millionaire trophy alongside this? Our [achievements guide](/en/gta6/achievements/) maps the path, and the [character guide](/en/gta6/character-guide/) covers the progression that speeds these loops.
 
-::: warning ⚠️ Pre-release content notice
-<!-- GTA6_PRERELEASE_NOTE -->
-This guide is based on leaked footage, official trailers, and pre-launch public data. **GTA 6 launches November 19, 2026** — exact payouts, mechanics, and locations above are subject to change and will be verified against real gameplay within 48 hours of release.
+::: tip ℹ️ Post-release content note
+<!-- GTA6_POSTRELEASE_NOTE -->
+GTA 6 launched on November 19, 2026 (PS5 / Xbox Series X|S). This guide is based on official Rockstar materials and pre-launch information; exact payouts, mechanics, and locations reflect pre-release data and are being verified against the final game. The in-game version is authoritative.
 :::
 
 

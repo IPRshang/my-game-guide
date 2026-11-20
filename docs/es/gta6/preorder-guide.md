@@ -8,9 +8,9 @@ tags: ['precompra GTA6','comprar GTA6','reembolso GTA6','comprar consola GTA6','
 
 # Guía de precompra de GTA6: dónde comprar, reembolsos y consola
 
-::: warning ⚠️ Aviso de contenido previo al lanzamiento
-<!-- GTA6_PRERELEASE_NOTE -->
-Esta guía se basa en filtraciones, tráileres oficiales y datos públicos previos al lanzamiento. **GTA 6 sale el 19 de noviembre de 2026** — las cifras, mecánicas y ubicaciones están sujetas a cambios y se verificarán con el juego real en 48 horas tras el lanzamiento.
+::: tip ℹ️ Nota de contenido post-lanzamiento
+<!-- GTA6_POSTRELEASE_NOTE -->
+GTA 6 se lanzó el 19 de noviembre de 2026 (PS5 / Xbox Series X|S). Esta guía se basa en material oficial de Rockstar y información previa al lanzamiento; las cifras, mecánicas y ubicaciones reflejan datos de preventa y se están verificando con el juego final. La versión en el juego es la definitiva.
 :::
 
 > 📌 **En resumen**: los que quieren jugar día uno prioricen PS5 / Xbox Series X|S; los de PC esperen el port. Compra solo en tiendas oficiales o en un minorista de confianza, y reembolsa pronto (antes de **descargar o jugar**) si elegiste mal de plataforma.

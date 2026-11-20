@@ -79,7 +79,7 @@ Rockstar North 联合工作室负责人 **Rob Nelson** 在 9 月初的采访里�
 
 ## 倒计时与下一步
 
-- **发售日**：2026-11-19（PS5 / Xbox Series X|S），数字版 **预载 11/12** 开启；
+- **发售日**：2026-11-19（PS5 / Xbox Series X|S），数字版 **预载 11/10** 开启；
 - **PC 版**：官方**未公布**，按 Rockstar 历史大概率晚于主机；详见 [GTA6 PC 版前瞻](/gta6/pc-version)；
 - **角色与地图**：双主角 Jason & Lucia，舞台 Leonida（含 Vice City），详见 [GTA6 角色指南](/gta6/character-guide) 与 [GTA6 地图指南](/gta6/map-guide)；
 - 想看 8/27 那支 27 分钟实机演示讲了什么，回 [GTA6 Extended Look 全解析](/gta6/extended-look-guide)。

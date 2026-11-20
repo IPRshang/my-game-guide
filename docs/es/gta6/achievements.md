@@ -12,6 +12,12 @@ date: 2026-07-28
 
 # 🏆 GTA6 — Guía completa de logros y trofeos
 
+::: tip ℹ️ Nota de contenido post-lanzamiento
+<!-- GTA6_POSTRELEASE_NOTE -->
+GTA 6 se lanzó el 19 de noviembre de 2026 (PS5 / Xbox Series X|S). Esta guía se basa en material oficial de Rockstar y información previa al lanzamiento; las cifras, mecánicas y ubicaciones reflejan datos de preventa y se están verificando con el juego final. La versión en el juego es la definitiva.
+:::
+
+
 > Las 57 insignias | Incluye trofeos ocultos | Ruta a Platino / 1000G
 
 ---

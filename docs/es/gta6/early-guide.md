@@ -5,6 +5,12 @@ description: "Cómo no abandonar al principio y sobrevivir en GTA 6: mundo abier
 
 # 🦩 Guía de inicio y supervivencia en GTA6 para principiantes
 
+::: tip ℹ️ Nota de contenido post-lanzamiento
+<!-- GTA6_POSTRELEASE_NOTE -->
+GTA 6 se lanzó el 19 de noviembre de 2026 (PS5 / Xbox Series X|S). Esta guía se basa en material oficial de Rockstar y información previa al lanzamiento; las cifras, mecánicas y ubicaciones reflejan datos de preventa y se están verificando con el juego final. La versión en el juego es la definitiva.
+:::
+
+
 > El regreso de Vice City · Mundo abierto de doble protagonista · **Guía práctica sin spoilers**
 
 Esta guía solo explica «cómo no abandonar al principio y cómo sobrevivir», sin revelar ninguna trama, personaje ni nombre de lugar. Las mecánicas a continuación se basan en los tráileres/demos oficiales de Rockstar y en reportajes de medios principales; **las cifras exactas y las mecánicas completas estarán sujetas al juego y a la Wiki oficial (una vez lanzado)**.

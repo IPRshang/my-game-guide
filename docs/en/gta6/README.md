@@ -1,18 +1,18 @@
 ---
 title: "GTA 6 (GTA VI) Strategy Hub — Release Date, Map & Cities, Vehicles, Cheat Codes & PC Specs"
-description: "GTA 6 hub (English): your pre-launch command center for the Nov 19, 2026 release — dual-protagonist deep dives, Leonida map previews, vehicle and cheat roundups, and a curated sub-page index built for day-one readiness."
+description: "GTA 6 hub (English): your guide center for the Nov 19, 2026 release — dual-protagonist deep dives, Leonida map, vehicle and cheat roundups, and a curated sub-page index."
 date: 2026-09-15
 ---
 
 # Grand Theft Auto VI — Strategy Hub
 
-**Our angle on this hub:** GTA VI isn't just "GTA V in Miami" — it's Rockstar's first current-gen-only, dual-protagonist mainline entry, and the longest-teased game in the studio's history (two delays, a 13-year gap since GTA V). This hub is built as a *day-one readiness* index: every sub-page below is a preview we'll convert to hands-on data the week of launch. Start with the [release date](/en/gta6/release-date/) and the [character guide](/en/gta6/character-guide/) if you're choosing what to read first.
+**Our angle on this hub:** GTA VI isn't just "GTA V in Miami" — it's Rockstar's first current-gen-only, dual-protagonist mainline entry, and one of the most anticipated games in the studio's history (two delays, a 13-year gap since GTA V). This hub is a curated index: sub-page data is being converted from pre-release info to hands-on verified data. Start with the [release date](/en/gta6/release-date/) and the [character guide](/en/gta6/character-guide/) if you're choosing what to read first.
 
-> **Beginner pitfall we keep seeing:** players treat "pre-order now" and "platform unknown" as the same kind of uncertainty. They aren't. The release date and console exclusivity are *official*; the PC version, price tiers, and most gameplay systems are *not yet confirmed*. Mixing the two is how day-one disappointment happens — this hub labels each claim by confidence so you can tell them apart.
+> **Beginner pitfall we keep seeing:** players lump together what is *official* and what is still *unconfirmed*. The release date and launch platforms are official; the PC version and most gameplay specifics are not. This hub labels each claim by confidence so you can tell them apart.
 
 > Vice City Returns · Rockstar Games · **Release: November 19, 2026 (delayed twice)** · PS5 / Xbox Series X|S (PC TBA)
 
-> ⚠️ **This is a pre-launch preview guide (data as of August 2026)**: GTA VI is not yet released. Everything below about mechanics and gameplay is based on Rockstar's official trailers (Trailer 1 / 2), official statements, and reputable media roundups, **subject to change in the final game**. We will add live, hands-on data after launch. Sub-pages are preview/leak-oriented and for reference only until release.
+> ℹ️ **Post-release content note**: GTA 6 launched on **November 19, 2026** (PS5 / Xbox Series X|S). Descriptions of mechanics and gameplay below are based on Rockstar's official trailers (Trailer 1 / 2), official statements, and pre-launch media roundups — they reflect **pre-release data being verified against the final game**, and the in-game version is authoritative.
 
 ### At a Glance
 
@@ -24,7 +24,7 @@ date: 2026-09-15
 | Genre | Open World / Action Adventure |
 | Setting | State of Leonida (Florida-inspired), centered on Vice City |
 | Protagonists | Lucia Caminos & Jason Duval |
-| Status | 🔜 Not yet released (pre-order preview) |
+| Status | ✅ Released 2026-11-19 (PS5 / Xbox Series X|S) |
 
 ---
 
@@ -48,19 +48,19 @@ GTA VI's full systems are not yet fully public. Confirmed directions so far:
 - **Online mode (GTA Online)**: series tradition; a companion online service is expected after the single-player launch, but timing and form are unannounced.
 - **Lifelike living systems**: trailers show greatly increased NPC density, environmental interaction, and richer vehicle / daily activities.
 
-> ⚠️ Combat, economy, and vehicle customization need real gameplay demos or launch to verify. We will add a "core mechanics — hands-on" section the week of launch.
+> ℹ️ The pre-release descriptions of combat, economy, and vehicle customization are being verified against the final game. We are adding a "core mechanics — hands-on" section as verification completes.
 
 ---
 
-## III. Beginner Tips (pre-launch preparation)
+## III. Beginner Tips
 
-Since the game isn't out yet, "getting started" here means **purchase & prep** so you can jump in seamlessly on day one:
+The game is out. Here is what to sort out before jumping in:
 
-1. **Confirm your platform**: launch is PS5 / Xbox Series X|S only. **No current-gen console = no game** (PS4 / Xbox One are explicitly unsupported).
-2. **Wishlist early**: search "GTA VI" on PlayStation Store / Microsoft Store and add to wishlist — you'll be notified when pre-orders open.
-3. **Follow official sources**: Rockstar Newswire, and Rockstar's official YouTube / X — all dates and gameplay changes come **only from official channels**; ignore third-party "insider leaks."
-4. **Free up storage**: current-gen open worlds are typically 80–100GB+, so clear console space in advance.
-5. **Manage expectations**: this title slipped twice; day-one patches or optimization issues are possible, so consider waiting for first-week reviews and patches before deep investment.
+1. **Confirm your platform**: available on PS5 / Xbox Series X|S. **No current-gen console = no game** (PS4 / Xbox One are explicitly unsupported); the PC version is not announced.
+2. **Buy from official stores**: search "GTA VI" on PlayStation Store / Microsoft Store, purchase through official channels, and check edition differences and refund policies.
+3. **Follow official sources**: Rockstar Newswire, and Rockstar's official YouTube / X — gameplay and updates come **only from official channels**; ignore third-party "insider leaks."
+4. **Free up storage**: the digital build is around 212GB, so clear console space and complete the pre-load.
+5. **Manage expectations**: day-one patches or optimization issues are possible, so consider waiting for first-week reviews and patches before deep investment.
 
 ---
 
@@ -76,7 +76,7 @@ Efficiency advice for series players (based on GTA's consistent design, expected
 
 ---
 
-## Our Take: What Actually Sets GTA VI Apart (Pre-Launch)
+## Our Take: What Actually Sets GTA VI Apart
 
 We don't expect the *core loop* to shock series veterans — drive, shoot, earn, repeat is Rockstar's formula and it works. The three things we're watching, and where we'd point a new player:
 
@@ -84,7 +84,7 @@ We don't expect the *core loop* to shock series veterans — drive, shoot, earn,
 - **Scale over spectacle.** "Largest map in series history" only helps if the systems fill it. We'll reserve judgment until the [map guide](/en/gta6/map-guide/) gets hands-on confirmation.
 - **Patience as a strategy.** Two delays suggest a studio guarding scope. Our honest advice: pre-load, but wait for the first patch before judging the experience.
 
-None of the above is a promise about mechanics — it's how we're framing the preview so the day-one hands-on write-ups land with context.
+None of the above is a promise about mechanics — it's context for how we frame the guide; exact mechanics are being verified against the final game.
 
 ---
 
@@ -102,15 +102,15 @@ A: **No.** Officially confirmed launch on current-gen consoles only; no plans fo
 **Q: How much will it cost?**
 A: As of August 2026, pricing is unannounced. There are rumors of tiered editions (Standard / Deluxe / Collector's), but **go by the official store page**.
 
-**Q: Is it worth pre-ordering now?**
-A: If you just want to play safely, waiting for launch-window reviews is safer; if you fear a physical-edition shortage, order from official channels once pre-orders open and check the refund policy.
+**Q: Is it worth buying now?**
+A: If you care about day-one stability, waiting for first-week reviews and patches is safer; buy through official channels and check the refund policy.
 
 **Q: Does it relate to GTA Online?**
 A: GTA VI single-player and online are usually a separate-but-linked ecosystem; online is expected to launch separately after the single-player game.
 
 ---
 
-## Strategy Navigation (sub-pages are preview/leak-oriented, for reference only before release)
+## Strategy Navigation (sub-page data reflects pre-release info, being verified against the final game)
 
 ### Release & Purchase
 - **[Release Date](./release-date)** — Nov 19, 2026 and per-platform launch timing
@@ -161,4 +161,4 @@ A: GTA VI single-player and online are usually a separate-but-linked ecosystem; 
 
 ---
 
-*Last updated 2026-09-15. Pre-launch preview hub; sub-page data is trailer/leak-based and will be verified against real gameplay after the November 19, 2026 launch.*
+*Last updated 2026-11-20. GTA 6 launched on November 19, 2026; sub-page data reflects pre-release info and is being verified against the final game.*

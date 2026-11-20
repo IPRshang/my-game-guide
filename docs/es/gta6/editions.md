@@ -6,6 +6,12 @@ tags: [GTA6, ediciones, Edición Estándar, Edición Definitiva, precompra]
 
 # GTA 6 Edición Estándar vs Definitiva
 
+::: tip ℹ️ Nota de contenido post-lanzamiento
+<!-- GTA6_POSTRELEASE_NOTE -->
+GTA 6 se lanzó el 19 de noviembre de 2026 (PS5 / Xbox Series X|S). Esta guía se basa en material oficial de Rockstar y información previa al lanzamiento; las cifras, mecánicas y ubicaciones reflejan datos de preventa y se están verificando con el juego final. La versión en el juego es la definitiva.
+:::
+
+
 **La Edición Estándar de GTA 6 cuesta 79,99 USD e incluye solo el juego base; la Edición Definitiva cuesta 99,99 USD y añade vehículos, armas, atuendos y una ubicación personalizada exclusivos sobre la Estándar.**
 
 ## Comparativa de ediciones

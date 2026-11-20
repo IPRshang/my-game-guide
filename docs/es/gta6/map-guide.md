@@ -9,6 +9,12 @@ tags: ['GTA6','mapa GTA6','Vice City GTA6','Leonida GTA6','tamaño mapa GTA6','u
 
 # Guía del mapa de GTA 6: Vice City y Leonida
 
+::: tip ℹ️ Nota de contenido post-lanzamiento
+<!-- GTA6_POSTRELEASE_NOTE -->
+GTA 6 se lanzó el 19 de noviembre de 2026 (PS5 / Xbox Series X|S). Esta guía se basa en material oficial de Rockstar y información previa al lanzamiento; las cifras, mecánicas y ubicaciones reflejan datos de preventa y se están verificando con el juego final. La versión en el juego es la definitiva.
+:::
+
+
 > 📌 **En resumen**: GTA 6 vuelve a la soleada **Vice City** y, por primera vez, abre todo el **estado de Leonida (inspirado en Florida)**, que promete ser el mundo abierto más grande que ha creado Rockstar. El tráiler de gameplay es la primera oportunidad real de ver este mapa de cerca.
 
 ---

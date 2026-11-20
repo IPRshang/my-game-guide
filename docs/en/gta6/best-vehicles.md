@@ -13,9 +13,9 @@ A tier list that only ranks top speed is half a guide — in GTA 6 the fastest c
 
 Fund your first rides with the early loops in our [GTA 6 money guide](/en/gta6/money-guide/), and pair any tier pick with the [achievements guide](/en/gta6/achievements/) if you're chasing the Car Collector set. The campaign escapes that justify these vehicles are in our [story walkthrough](/en/gta6/story-guide/), and spawn regions are covered in the [map guide](/en/gta6/map-guide/).
 
-::: warning ⚠️ Pre-release content notice
-<!-- GTA6_PRERELEASE_NOTE -->
-This guide is based on leaked footage, official trailers, and pre-launch public data. **GTA 6 launches November 19, 2026** — exact payouts, mechanics, and locations above are subject to change and will be verified against real gameplay within 48 hours of release.
+::: tip ℹ️ Post-release content note
+<!-- GTA6_POSTRELEASE_NOTE -->
+GTA 6 launched on November 19, 2026 (PS5 / Xbox Series X|S). This guide is based on official Rockstar materials and pre-launch information; exact payouts, mechanics, and locations reflect pre-release data and are being verified against the final game. The in-game version is authoritative.
 :::
 
 

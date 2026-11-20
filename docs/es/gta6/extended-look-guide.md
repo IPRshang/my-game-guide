@@ -5,6 +5,12 @@ description: "«GTA6: An Extended Look» se estrena el 27 de agosto de 2026. Est
 
 # Guía para ver GTA6 «An Extended Look» del 27/8
 
+::: tip ℹ️ Nota de contenido post-lanzamiento
+<!-- GTA6_POSTRELEASE_NOTE -->
+GTA 6 se lanzó el 19 de noviembre de 2026 (PS5 / Xbox Series X|S). Esta guía se basa en material oficial de Rockstar y información previa al lanzamiento; las cifras, mecánicas y ubicaciones reflejan datos de preventa y se están verificando con el juego final. La versión en el juego es la definitiva.
+:::
+
+
 Rockstar ha confirmado que **Grand Theft Auto VI: An Extended Look** se estrenará el **27 de agosto de 2026 (jueves)**. Es una nueva muestra concentrada de la obra más esperada de 2026, tras los tráileres primero y segundo. Esta página te ayuda a ver la emisión a la hora y en la plataforma correctas, y a ver con realismo «qué prometió y qué no prometió».
 
 ## 1. ¿Qué es exactamente?

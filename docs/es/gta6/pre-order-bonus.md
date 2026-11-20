@@ -6,6 +6,12 @@ tags: [GTA6, precompra, bonificación, Vintage Vice City, GTA+]
 
 # ¿Cuál es la bonificación de precompra de GTA 6? ¿Cómo precomprar?
 
+::: tip ℹ️ Nota de contenido post-lanzamiento
+<!-- GTA6_POSTRELEASE_NOTE -->
+GTA 6 se lanzó el 19 de noviembre de 2026 (PS5 / Xbox Series X|S). Esta guía se basa en material oficial de Rockstar y información previa al lanzamiento; las cifras, mecánicas y ubicaciones reflejan datos de preventa y se están verificando con el juego final. La versión en el juego es la definitiva.
+:::
+
+
 **Las precompras de GTA 6 abrieron en todo el mundo el 25 de junio de 2026. Quien precompre o compre antes del 20 de noviembre recibe el pack "Vintage Vice City", y la edición digital añade 1 mes de GTA+ gratis.**
 
 Dónde precomprar: PlayStation Store, Microsoft Store, grandes cadenas y rockstargames.com/VI.

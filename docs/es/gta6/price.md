@@ -6,6 +6,12 @@ description: 'Precio de GTA 6 confirmado: Estándar $79.99 vs Ultimate $99.99. P
 
 # Precio y ediciones de GTA 6 (2026)
 
+::: tip ℹ️ Nota de contenido post-lanzamiento
+<!-- GTA6_POSTRELEASE_NOTE -->
+GTA 6 se lanzó el 19 de noviembre de 2026 (PS5 / Xbox Series X|S). Esta guía se basa en material oficial de Rockstar y información previa al lanzamiento; las cifras, mecánicas y ubicaciones reflejan datos de preventa y se están verificando con el juego final. La versión en el juego es la definitiva.
+:::
+
+
 Grand Theft Auto VI llega el **19 de noviembre de 2026** para **PS5 y Xbox Series X|S** (sin fecha de PC por ahora). Esta página cubre el **precio oficial confirmado, las diferencias entre ediciones y el bono de precompra**, para que decidas qué versión comprar.
 
 ## Ediciones y precio
@@ -21,7 +27,7 @@ Grand Theft Auto VI llega el **19 de noviembre de 2026** para **PS5 y Xbox Serie
 
 - **Precompra abierta**: 25 de junio de 2026.
 - **Bono de precompra**: quien precompre o compre antes del **20 de noviembre de 2026** recibe el **Pack Vice City Vintage**, con objetos temáticos de la edad de oro neón de Vice City.
-- **Precarga digital**: alrededor del **12 de noviembre de 2026**.
+- **Precarga digital**: desde el **10 de noviembre de 2026** (hasta ~212 GB).
 - **Copia física**: un código en caja (token de precarga), no un disco completo.
 
 ## Plataformas y dónde comprar

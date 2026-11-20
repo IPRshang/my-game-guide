@@ -8,9 +8,9 @@ tags: ['GTA6 preorder','GTA6 buy','GTA6 refund','GTA6 console buying','GTA6 chea
 
 # GTA6 Pre-Order: Where to Buy, Refunds & Console Buying Guide
 
-::: warning ⚠️ Pre-release content notice
-<!-- GTA6_PRERELEASE_NOTE -->
-This guide is based on leaked footage, official trailers, and pre-launch public data. **GTA 6 launches November 19, 2026** — exact payouts, mechanics, and locations above are subject to change and will be verified against real gameplay within 48 hours of release.
+::: tip ℹ️ Post-release content note
+<!-- GTA6_POSTRELEASE_NOTE -->
+GTA 6 launched on November 19, 2026 (PS5 / Xbox Series X|S). This guide is based on official Rockstar materials and pre-launch information; exact payouts, mechanics, and locations reflect pre-release data and are being verified against the final game. The in-game version is authoritative.
 :::
 
 > 📌 **TL;DR**: Launch-day players should prioritize PS5 / Xbox Series X|S; PC players should wait for the PC port. Only buy from official stores or a retailer you trust, and refund fast (before you **download or play**) if you picked the wrong platform.

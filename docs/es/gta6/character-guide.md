@@ -7,6 +7,12 @@ description: 'Guía completa del sistema de doble protagonista Jason y Lucia en 
 
 # Habilidades y progresión de los dos protagonistas de GTA6
 
+::: tip ℹ️ Nota de contenido post-lanzamiento
+<!-- GTA6_POSTRELEASE_NOTE -->
+GTA 6 se lanzó el 19 de noviembre de 2026 (PS5 / Xbox Series X|S). Esta guía se basa en material oficial de Rockstar y información previa al lanzamiento; las cifras, mecánicas y ubicaciones reflejan datos de preventa y se están verificando con el juego final. La versión en el juego es la definitiva.
+:::
+
+
 GTA6 retoma el sistema de múltiples protagonistas de GTA V con mejoras importantes. Los dos protagonistas — **Jason** y **Lucia** — tienen cada uno su propio árbol de habilidades. Entender sus diferencias es clave para jugar con eficiencia.
 
 ## Resumen de protagonistas

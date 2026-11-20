@@ -8,9 +8,9 @@ tags: ['GTA6','GTA6 release date','GTA6 platforms','GTA6 PC requirements','GTA6 
 
 # GTA6 Release Date, Platforms & PC Requirements Guide
 
-::: warning ⚠️ Pre-release content notice
-<!-- GTA6_PRERELEASE_NOTE -->
-This guide is based on leaked footage, official trailers, and pre-launch public data. **GTA 6 launches November 19, 2026** — exact payouts, mechanics, and locations above are subject to change and will be verified against real gameplay within 48 hours of release.
+::: tip ℹ️ Post-release content note
+<!-- GTA6_POSTRELEASE_NOTE -->
+GTA 6 launched on November 19, 2026 (PS5 / Xbox Series X|S). This guide is based on official Rockstar materials and pre-launch information; exact payouts, mechanics, and locations reflect pre-release data and are being verified against the final game. The in-game version is authoritative.
 :::
 
 
@@ -30,7 +30,7 @@ This guide is based on leaked footage, official trailers, and pre-launch public 
 | Second delay confirmed | ✅ Announced | From 2025 → May 26, 2026 → **Nov 19, 2026** (Rockstar, Nov 6 2025) |
 | Gameplay demo premiere | 🔔 Aug 27 | Netflix premiere, then on Rockstar's official YouTube |
 | Pre-orders | ✅ Open | Since June 25, 2026 on PS5 / Xbox digital stores |
-| Digital pre-load | 🔔 Pre-launch | Around November 12 |
+| Digital pre-load | 🔔 Pre-launch | From November 10 (~212GB) |
 | Official release | ✅ **Nov 19, 2026** | PS5 / Xbox Series X|S; PC date TBA |
 
 > 💡 **Update notice**: This page is kept current with official announcements. The date is locked; next watch for the PC timeline and launch reviews.
@@ -241,7 +241,7 @@ A: No. GTA6 launches only on PS5 and Xbox Series X|S; the PC date is TBA. Rockst
 A: The Standard Edition is priced at $79.99 and the Ultimate Edition (digital only) at $99.99. Regional tax-inclusive prices vary by store.
 
 **Q: Can I pre-order GTA6?**
-A: Yes. Pre-orders opened on June 25, 2026 on the PS5 and Xbox digital stores; digital pre-load is expected around November 12.
+A: Yes. Pre-orders opened on June 25, 2026 on the PS5 and Xbox digital stores; digital pre-load opened November 10, 2026.
 
 **Q: Will GTA6 be on PS4 or Xbox One?**
 A: No. Rockstar has confirmed GTA6 is only for PS5, Xbox Series X|S, and (later) PC. Last-gen consoles cannot run it.

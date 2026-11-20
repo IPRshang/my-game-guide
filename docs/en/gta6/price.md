@@ -5,9 +5,9 @@ description: "GTA 6 price confirmed: Standard $79.99 vs Ultimate $99.99. Pre-ord
 
 # GTA 6 Price & Editions (2026)
 
-::: warning ⚠️ Pre-release content notice
-<!-- GTA6_PRERELEASE_NOTE -->
-This guide is based on leaked footage, official trailers, and pre-launch public data. **GTA 6 launches November 19, 2026** — exact payouts, mechanics, and locations above are subject to change and will be verified against real gameplay within 48 hours of release.
+::: tip ℹ️ Post-release content note
+<!-- GTA6_POSTRELEASE_NOTE -->
+GTA 6 launched on November 19, 2026 (PS5 / Xbox Series X|S). This guide is based on official Rockstar materials and pre-launch information; exact payouts, mechanics, and locations reflect pre-release data and are being verified against the final game. The in-game version is authoritative.
 :::
 
 
@@ -26,7 +26,7 @@ Grand Theft Auto VI lands on **November 19, 2026** for **PS5 and Xbox Series X|S
 
 - **Pre-order opened**: June 25, 2026.
 - **Pre-order bonus**: everyone who pre-orders or buys before **November 20, 2026** gets the **Vintage Vice City Pack** — neon golden-age themed in-game items.
-- **Digital pre-load**: around **November 12, 2026**.
+- **Digital pre-load**: from **November 10, 2026** (up to ~212GB).
 - **Physical copy**: a code-in-a-box (preload token), not a full disc.
 
 ## Platforms & where to buy

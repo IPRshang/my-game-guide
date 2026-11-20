@@ -5,6 +5,12 @@ description: "Desde el 18 de agosto de 2026, una fuente con el seudónimo «Cybe
 
 # Recopilación de filtraciones de GTA6: mapa / órdenes de busca / sistema moral / combustible
 
+::: tip ℹ️ Nota de contenido post-lanzamiento
+<!-- GTA6_POSTRELEASE_NOTE -->
+GTA 6 se lanzó el 19 de noviembre de 2026 (PS5 / Xbox Series X|S). Esta guía se basa en material oficial de Rockstar y información previa al lanzamiento; las cifras, mecánicas y ubicaciones reflejan datos de preventa y se están verificando con el juego final. La versión en el juego es la definitiva.
+:::
+
+
 Desde el **18 de agosto de 2026**, una fuente que se hace llamar «CyberLeek» ha publicado en línea varios clips de juego, imágenes de mapas y grabaciones. Rockstar y Take-Two emitieron luego avisos de retirada por DMCA —la comunidad lo interpreta en general como una señal de «confirmación indirecta de que el material es auténtico»—, pero **Rockstar nunca ha confirmado oficialmente** la autenticidad de este material.
 
 Informantes internos (como NateTheHate) señalan que algunos clips tienen más de un año de antigüedad, por lo que **podrían no reflejar el próximo evento de Netflix ni el producto final**. Considera cada detalle a continuación como material de build de desarrollo «no confirmado y sujeto a cambios».

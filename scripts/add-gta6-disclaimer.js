@@ -1,63 +1,104 @@
 #!/usr/bin/env node
 /**
- * Pre-release EEAT guard for GTA6 guide pages.
+ * Post-release EEAT note for GTA6 guide pages.
  *
- * Injects a prominent, SEO-friendly disclaimer right after the H1 of every
- * GTA6 (and /en/gta6) guide page, marking the content as pre-launch /
- * based on leaks & official trailers, with the real launch date and a
- * promise to verify within 48h of release. This lowers the risk of Google
- * treating pre-launch "exact numbers" as low-quality / misleading content.
+ * GTA 6 launched on 2026-11-19. This script maintains an honest, SEO-friendly
+ * note on every GTA6 guide page: the game is OUT, and the guide's concrete
+ * numbers (payouts / mechanics / locations) are pre-release data being
+ * verified against the final game.
  *
- * Idempotent: skips any file that already carries the MARKER comment.
+ * Two modes:
+ *   - Normal (default, used in CI build): replaces any legacy pre-release
+ *     block, and injects the new note after the H1 of pages that have no note.
+ *   - MIGRATE_ONLY=1: only replaces legacy blocks; does NOT inject into pages
+ *     that never had a note (used for the one-time 2026-11-20 migration).
+ *
+ * Idempotent: skips any file already carrying the new MARKER.
  * Excludes README.md (hub/index pages).
- *
- * Run any time (local or in CI, before/after build). Safe to re-run.
- *   node scripts/add-gta6-disclaimer.js
  */
-
 const fs = require('fs');
 const path = require('path');
 
 const DOCS = path.resolve(__dirname, '..', 'docs');
-const MARKER = 'GTA6_PRERELEASE_NOTE';
+const OLD_MARKER = 'GTA6_PRERELEASE_NOTE';
+const MARKER = 'GTA6_POSTRELEASE_NOTE';
+const MIGRATE_ONLY = process.env.MIGRATE_ONLY === '1';
 
-const ZH = `::: warning ⚠️ 发售前内容提示
+const ZH = `::: tip ℹ️ 发售后内容说明
 <!-- ${MARKER} -->
-本攻略基于 GTA6 泄露片段、官方预告及发售前公开数据整理。**游戏将于 2026 年 11 月 19 日正式发售**，文中具体收益、机制、地点等均以发售后实测为准，发售 48 小时内我们会逐一核验并更新。
+GTA6 已于 2026 年 11 月 19 日正式发售（PS5 / Xbox Series X|S）。本攻略基于 Rockstar 官方公开资料与发售前信息整理，文中收益、机制、地点等具体数据为发售前口径，正结合正式版逐一核验更新，最终以游戏内实际为准。
 :::`;
 
-const EN = `::: warning ⚠️ Pre-release content notice
+const EN = `::: tip ℹ️ Post-release content note
 <!-- ${MARKER} -->
-This guide is based on leaked footage, official trailers, and pre-launch public data. **GTA 6 launches November 19, 2026** — exact payouts, mechanics, and locations above are subject to change and will be verified against real gameplay within 48 hours of release.
+GTA 6 launched on November 19, 2026 (PS5 / Xbox Series X|S). This guide is based on official Rockstar materials and pre-launch information; exact payouts, mechanics, and locations reflect pre-release data and are being verified against the final game. The in-game version is authoritative.
 :::`;
 
-function inject(absPath, block) {
-  const txt = fs.readFileSync(absPath, 'utf8');
-  if (txt.includes(MARKER)) return false; // idempotent — already injected
-  const lines = txt.split('\n');
-  const h1 = lines.findIndex((l) => /^#\s/.test(l));
-  if (h1 === -1) return false; // no H1, skip to be safe
-  const blockLines = block.split('\n');
-  // blank line + block lines + blank line, so the ::: container has
-  // surrounding blank lines and renders correctly in VuePress.
-  lines.splice(h1 + 1, 0, '', ...blockLines, '');
-  fs.writeFileSync(absPath, lines.join('\n'));
-  return true;
+const ES = `::: tip ℹ️ Nota de contenido post-lanzamiento
+<!-- ${MARKER} -->
+GTA 6 se lanzó el 19 de noviembre de 2026 (PS5 / Xbox Series X|S). Esta guía se basa en material oficial de Rockstar y información previa al lanzamiento; las cifras, mecánicas y ubicaciones reflejan datos de preventa y se están verificando con el juego final. La versión en el juego es la definitiva.
+:::`;
+
+const BLOCKS = { '': ZH, en: EN, es: ES };
+
+/** Locate the ::: container that wraps the legacy marker line. */
+function findBlockBounds(lines, markerIdx) {
+  let start = -1;
+  for (let i = markerIdx; i >= 0; i--) {
+    if (/^:::/.test(lines[i])) { start = i; break; }
+  }
+  let end = -1;
+  for (let i = markerIdx; i < lines.length; i++) {
+    if (/^:::/.test(lines[i])) { end = i; break; }
+  }
+  return { start, end };
 }
 
-let changed = 0;
-const touched = [];
-for (const lang of ['', 'en']) {
+function processFile(absPath, block) {
+  const txt = fs.readFileSync(absPath, 'utf8');
+  if (txt.includes(MARKER)) return null; // already migrated / injected
+
+  const lines = txt.split('\n');
+  const blockLines = block.split('\n');
+  const oldIdx = lines.findIndex((l) => l.includes(OLD_MARKER));
+
+  if (oldIdx !== -1) {
+    const { start, end } = findBlockBounds(lines, oldIdx);
+    if (start === -1 || end === -1 || start >= end) {
+      throw new Error(`Legacy block bounds not found in ${absPath}`);
+    }
+    const next = [...lines.slice(0, start), ...blockLines, ...lines.slice(end + 1)];
+    fs.writeFileSync(absPath, next.join('\n'));
+    return 'replaced';
+  }
+
+  if (MIGRATE_ONLY) return null; // do not add notes to pages that never had one
+
+  const h1 = lines.findIndex((l) => /^#\s/.test(l));
+  if (h1 === -1) return null; // no H1, skip to be safe
+  const next = [...lines.slice(0, h1 + 1), '', ...blockLines, '', ...lines.slice(h1 + 1)];
+  fs.writeFileSync(absPath, next.join('\n'));
+  return 'injected';
+}
+
+let replaced = 0;
+let injected = 0;
+const errors = [];
+for (const lang of ['', 'en', 'es']) {
   const dir = path.join(DOCS, lang, 'gta6');
   if (!fs.existsSync(dir)) continue;
   for (const f of fs.readdirSync(dir)) {
     if (!f.endsWith('.md') || f === 'README.md') continue;
     const abs = path.join(dir, f);
-    if (inject(abs, lang === 'en' ? EN : ZH)) {
-      changed++;
-      touched.push(path.relative(DOCS, abs).replace(/\\/g, '/'));
+    try {
+      const result = processFile(abs, BLOCKS[lang]);
+      if (result === 'replaced') replaced++;
+      else if (result === 'injected') injected++;
+    } catch (e) {
+      errors.push(`${path.relative(DOCS, abs)}: ${e.message}`);
     }
   }
 }
-console.log(`[gta6-disclaimer] injected pre-release notice into ${changed} page(s)`);
-touched.forEach((t) => console.log('  + ' + t));
+console.log(`[gta6-note] mode=${MIGRATE_ONLY ? 'MIGRATE_ONLY' : 'FULL'} replaced=${replaced} injected=${injected} errors=${errors.length}`);
+errors.forEach((e) => console.error('  ! ' + e));
+if (errors.length) process.exitCode = 1;

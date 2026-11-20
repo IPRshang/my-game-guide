@@ -79,7 +79,7 @@ On September 4, Miami-Dade officials pushed back on the idea of branding the cit
 
 ## Countdown and What's Next
 
-- **Release date**: November 19, 2026 (PS5 / Xbox Series X|S); digital **pre-load opens November 12**;
+- **Release date**: November 19, 2026 (PS5 / Xbox Series X|S); digital **pre-load opened November 10**;
 - **PC version**: **unannounced**; historically Rockstar ships console first, PC later — see [GTA 6 PC Version Preview](/en/gta6/pc-version);
 - **Characters & map**: dual protagonists Jason & Lucia, set in Leonida (incl. Vice City) — see [GTA 6 Characters](/en/gta6/character-guide) and [GTA 6 Map](/en/gta6/map-guide);
 - For what the 27-minute Aug 27 demo actually showed, revisit [GTA 6 Extended Look Breakdown](/en/gta6/extended-look-guide).
@@ -97,7 +97,7 @@ A: Officially locked to **November 19, 2026**, on PS5 and Xbox Series X|S. It sl
 A: Rockstar has **not announced any PC version or date**. By Rockstar history (GTA 5, RDR 2 shipped console-first, PC later), PC will likely follow — but any specific date is speculation. See [GTA 6 PC Version Preview](/en/gta6/pc-version).
 
 **Q:Are pre-orders open? How much?**
-A: Pre-orders opened **June 25, 2025**. US standard edition **$79.99**, ultimate **$99.99**; digital pre-load begins **November 12, 2026**. Edition differences: [GTA 6 Editions](/en/gta6/editions).
+A: Pre-orders opened **June 25, 2025**. US standard edition **$79.99**, ultimate **$99.99**; digital pre-load opened **November 10, 2026**. Edition differences: [GTA 6 Editions](/en/gta6/editions).
 
 **Q:How do I get the limited DualSense controllers?**
 A: Pre-orders open September 10, 2026; they launch alongside the game as collector peripherals, not game content. See [GTA 6 Pre-order & Bonuses](/en/gta6/pre-order-bonus).

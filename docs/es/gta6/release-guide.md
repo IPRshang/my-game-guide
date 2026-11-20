@@ -8,6 +8,12 @@ tags: ['GTA6','fecha de lanzamiento GTA6','plataformas GTA6','requisitos GTA6 PC
 
 # Guía de GTA6: Fecha de lanzamiento, plataformas y requisitos para PC
 
+::: tip ℹ️ Nota de contenido post-lanzamiento
+<!-- GTA6_POSTRELEASE_NOTE -->
+GTA 6 se lanzó el 19 de noviembre de 2026 (PS5 / Xbox Series X|S). Esta guía se basa en material oficial de Rockstar y información previa al lanzamiento; las cifras, mecánicas y ubicaciones reflejan datos de preventa y se están verificando con el juego final. La versión en el juego es la definitiva.
+:::
+
+
 > 📌 **En resumen**: GTA6 sale primero en PS5 / Xbox Series X|S. La versión para PC llegará más tarde. Si quieres jugar el primer día, consigue una PS5 o una Xbox Series X. Los jugadores de PC deben revisar los requisitos estimados y presupuestar mejoras.
 
 ---
@@ -24,7 +30,7 @@ tags: ['GTA6','fecha de lanzamiento GTA6','plataformas GTA6','requisitos GTA6 PC
 | Segundo retraso confirmado | ✅ Anunciado | De 2025 → 26 may 2026 → **19 nov 2026** (Rockstar, 6 nov 2025) |
 | Estreno de gameplay | 🔔 27 ago | Estreno en Netflix, luego en YouTube oficial de Rockstar |
 | Precompra | ✅ Abierta | Desde el 25 de junio de 2026 en tiendas digitales de PS5 / Xbox |
-| Precarga digital | 🔔 Pre-lanzamiento | Alrededor del 12 de noviembre |
+| Precarga digital | 🔔 Pre-lanzamiento | Desde el 10 de noviembre (~212 GB) |
 | Lanzamiento oficial | ✅ **19 nov 2026** | PS5 / Xbox Series X|S; fecha de PC por confirmar |
 
 > 💡 **Aviso de actualización**: Esta página se mantiene al día con los anuncios oficiales. La fecha está fijada; a continuación, atención a la fecha de PC y a los análisis de lanzamiento.
@@ -156,7 +162,7 @@ Rockstar reveló los precios con la precompra el 25 de junio de 2026:
 |---|---|---|
 | **Edición Estándar** | **$79.99** | Juego base completo |
 | **Edición Ultimate (solo digital)** | **$99.99** | Juego base + contenido exclusivo en juego (vehículos / bonos de efectivo) |
-| Edición física (código en caja) | Igual que Estándar | Código canjeable; precarga ~12 nov |
+| Edición física (código en caja) | Igual que Estándar | Código canjeable; precarga desde 10 nov |
 
 > 💡 Los precios con impuestos varían por región. Lo que añade Ultimate respecto a Estándar está en la página oficial.
 > 📣 **Siguiente lectura**: [Guía de precompra de GTA6: ediciones, tiendas, reembolsos y consolas](./preorder-guide.md)
@@ -210,7 +216,7 @@ A: No. GTA6 sale solo en PS5 y Xbox Series X|S; la fecha de PC está por confirm
 A: La Edición Estándar cuesta $79.99 y la Edición Ultimate (solo digital) $99.99. Los precios con impuestos varían por región.
 
 **Q: ¿Se puede precomprar GTA6?**
-A: Sí. Las precompras abrieron el 25 de junio de 2026 en las tiendas digitales de PS5 y Xbox; la precarga digital se espera cerca del 12 de noviembre.
+A: Sí. Las precompras abrieron el 25 de junio de 2026 en las tiendas digitales de PS5 y Xbox; la precarga digital abrió el 10 de noviembre de 2026.
 
 **Q: ¿Habrá GTA6 en PS4 o Xbox One?**
 A: No. Rockstar confirmó que GTA6 es solo para PS5, Xbox Series X|S y (más adelante) PC. Las consolas de la generación anterior no pueden ejecutarlo.

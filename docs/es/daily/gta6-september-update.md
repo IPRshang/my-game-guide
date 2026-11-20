@@ -79,7 +79,7 @@ El 4 de septiembre, funcionarios de Miami-Dade rechazaron la idea de marcar la c
 
 ## Cuenta atrás y próximos pasos
 
-- **Lanzamiento**: 19 de noviembre de 2026 (PS5 / Xbox Series X|S); la **precarca digital abre el 12 de noviembre**;
+- **Lanzamiento**: 19 de noviembre de 2026 (PS5 / Xbox Series X|S); la **precarga digital abrió el 10 de noviembre**;
 - **Versión PC**: **sin anunciar**; por historia Rockstar lanza consola primero, PC después — ver [Versión PC de GTA 6](/es/gta6/pc-version);
 - **Personajes y mapa**: dos protagonistas Jason y Lucia, en Leonida (incl. Vice City) — ver [Personajes de GTA 6](/es/gta6/character-guide) y [Mapa de GTA 6](/es/gta6/map-guide);
 - Para lo que mostró la demo de 27 minutos del 27 de agosto, revisa [Análisis del Extended Look](/es/gta6/extended-look-guide).
@@ -97,7 +97,7 @@ A: Oficialmente fijado al **19 de noviembre de 2026**, en PS5 y Xbox Series X|S.
 A: Rockstar **no ha anunciado ninguna versión ni fecha de PC**. Por historia de Rockstar (GTA 5, RDR 2 salieron consola primero, PC después), PC llegará luego — pero cualquier fecha es especulación. Ver [Versión PC de GTA 6](/es/gta6/pc-version).
 
 **Q:Están abiertas las precompras? Cuánto cuesta?**
-A: Las precompras abrieron el **25 de junio de 2025**. Estándar EE.UU. **$79.99**, definitiva **$99.99**; la precarga digital comienza el **12 de noviembre de 2026**. Diferencias: [Ediciones de GTA 6](/es/gta6/editions).
+A: Las precompras abrieron el **25 de junio de 2025**. Estándar EE.UU. **$79.99**, definitiva **$99.99**; la precarga digital abrió el **10 de noviembre de 2026**. Diferencias: [Ediciones de GTA 6](/es/gta6/editions).
 
 **Q:Cómo consigo las DualSense limitadas?**
 A: Precompra abre el 10 de septiembre de 2026; salen junto al juego como periféricos de colección, no contenido. Ver [Precompra y bonos de GTA 6](/es/gta6/pre-order-bonus).

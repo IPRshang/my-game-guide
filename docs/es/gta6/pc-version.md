@@ -5,6 +5,12 @@ description: "La versión de PC de GTA6 aún no ha sido anunciada oficialmente. 
 
 # Estado de la versión de PC de GTA6: fecha de lanzamiento, adelanto de requisitos y consejos
 
+::: tip ℹ️ Nota de contenido post-lanzamiento
+<!-- GTA6_POSTRELEASE_NOTE -->
+GTA 6 se lanzó el 19 de noviembre de 2026 (PS5 / Xbox Series X|S). Esta guía se basa en material oficial de Rockstar y información previa al lanzamiento; las cifras, mecánicas y ubicaciones reflejan datos de preventa y se están verificando con el juego final. La versión en el juego es la definitiva.
+:::
+
+
 Hasta ahora, **Rockstar no ha publicado ninguna información sobre la versión de PC de GTA6**. Las plataformas de lanzamiento inicial confirmadas son solo **PlayStation 5 y Xbox Series X|S**, con fecha de lanzamiento el **19 de noviembre de 2026**. Esta página resume qué pueden dar por seguro y qué no los jugadores de PC, y etiqueta explícitamente toda «predicción» como especulación.
 
 ## 1. Estado confirmado actual
